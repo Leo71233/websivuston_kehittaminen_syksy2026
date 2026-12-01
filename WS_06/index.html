@@ -1,0 +1,110 @@
+<!doctype html>
+<html>
+  <head>
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap JavaScript (place before closing </body> tag) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <title>My First HTML Page</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #82718a;
+      }
+      h1 {
+        color: darkcyan;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Yleistä tietoa</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">aihe 1</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#">aihe 2</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">aihe 3</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 col-12">Column 1</div>
+        <div class="col-md-4 col-12">Column 2</div>
+        <div class="col-md-4 col-12">Column 3</div>
+      </div>
+    </div>
+    <button class="btn btn-primary">Primary</button>
+    <button class="btn btn-secondary">Secondary</button>
+    <button class="btn btn-success">Success</button>
+    <div class="card" style="width: 18rem">
+      <img
+        src="mersu.coding.jpeg"
+        class="card-img-top"
+        alt="A person sits at a desk, focused on coding on a laptop. The relaxed workspace is outdoors or in a nearby open setting, with a Mercedes-Benz vehicle visible and no text present in the image."
+      />
+      <div class="card-body">
+        <h5 class="card-title">Card Title</h5>
+        <p class="card-text">This is a simple card example using Bootstrap.</p>
+        <a href="#" class="btn btn-primary">Learn More</a>
+      </div>
+    </div>
+    <div class="alert alert-warning" role="alert">
+  This is a warning alert—check it out!
+</div>
+    <h1 style="color: darkcyan">Tervehdys, lukijat!</h1>
+    <p>olen opiskelija ja opiskelen verkkosivujen tekemistä</p>
+    <img src="../WS_05/IMG_tehtävä.jpeg" alt="minun kuva" />
+    <h2>Lempi vapaa-ajan tekemiset</h2>
+    <ol>
+      <li>Partion harrastaminen</li>
+      <li>Ulkoilu</li>
+      <li>Laskettelu</li>
+    </ol>
+    <a href="https://mesikammenet.fi/">vieraile mesikammenet.fi</a>
+    <table>
+      <tr>
+        <th>kurssit</th>
+        <th>tilanne</th>
+      </tr>
+      <tr>
+        <td>ict infrastuktuuri ja pilvipalvelut</td>
+        <td>päättynyt</td>
+      </tr>
+      <tr>
+        <td>enkku</td>
+        <td>kesken</td>
+      </tr>
+    </table>
+    <form>
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" /><br /><br />
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" /><br /><br />
+      <input type="submit" value="Submit" />
+    </form>
+    <div class="content-box">
+      <h3>Sample Heading</h3>
+      <p></p>
+    </div>
+  </body>
+</html>
